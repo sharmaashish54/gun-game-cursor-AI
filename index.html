@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arena One: Browser FPS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <h1>Arena One</h1>
+        <p>
+          A fast browser 3D-style first person shooter. Fight one AI opponent in
+          a closed arena and survive as long as possible.
+        </p>
+        <ul class="controls">
+          <li><strong>Arrow Up:</strong> Move forward</li>
+          <li><strong>Arrow Down:</strong> Move backward</li>
+          <li><strong>Arrow Left:</strong> Turn left</li>
+          <li><strong>Arrow Right:</strong> Turn right</li>
+          <li><strong>Space:</strong> Shoot</li>
+        </ul>
+      </header>
+
+      <section class="game-wrap">
+        <button id="refreshArenaBtn" class="refresh-btn" type="button">
+          Refresh
+        </button>
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div class="hud" id="hud"></div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
